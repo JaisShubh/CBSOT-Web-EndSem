@@ -1,4 +1,4 @@
-import React from 'react'
+import React from 'react';
 
 export default function Crest(){
   return <svg className="crest" viewBox="0 0 100 100" aria-label="Knight Studios" role="img">
