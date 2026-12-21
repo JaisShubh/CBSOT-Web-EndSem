@@ -1,20 +1,17 @@
-import React from 'react'
-import Title from './Title'
-import { team } from '../data'
+import { imagePath } from '../images';
+import React from 'react';
+
+import { team } from '../data';
 
 export default function Team() {
   return (
     <section id="team" className="container">
-      <Title>Team Members</Title>
+
 
       <div className="members">
         {team.map(([name, role, bio], index) => (
           <article key={name}>
-            <div
-              className={'photo portrait person' + index}
-              role="img"
-              aria-label={name}
-            />
+            <img src={imagePath(`team/team-${index + 1}.jpg`)} alt={name} />
             <h3>{name}</h3>
             <small>{role}</small>
             <p>{bio}</p>
