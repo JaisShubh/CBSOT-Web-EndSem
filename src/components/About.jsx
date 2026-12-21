@@ -1,21 +1,24 @@
-import React from 'react';
-import Title from './Title';
+import { imagePath } from '../images'
+import React from 'react'
+import Title from './Title'
 
 export default function About() {
-    return <section className="container" id="about">
-        <Title subtitle="Meet the people and ideas behind our studio">About Us</Title>
-        <div className="columns">
-            <div className="frame"><div className="photo office" role="img" aria-label="Creative team gathered around a studio table" /></div>
-            <div>
-                <h3>Design with a clear purpose</h3>
-                <p>We are a small team of designers, strategists and developers. We help organisations tell their stories through visual identities and digital experiences.</p>
-                <ul>
-                    <li>We start by listening to your team and your customers.</li>
-                    <li>We share sketches and prototypes early, while ideas are still easy to change.</li>
-                    <li>We test each design across screens, from a phone in your hand to a desktop monitor.</li>
-                </ul>
-                <p>Our work continues beyond launch. We leave you with practical guidelines and templates so your next campaign feels like part of the same brand.</p>
-            </div>
+  return (
+    <section className="container" id="about">
+      <Title subtitle="Magnam dolores commodi suscipit eius consequatur">About Us</Title>
+      <div className="columns">
+        <img className="frame" src={imagePath('about.jpg')} alt="Team meeting" />
+        <div>
+          <h3>Voluptatem dignissimos provident quasi corporis</h3>
+          <p><em>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</em></p>
+          <ul>
+            <li>Ullamco laboris nisi ut aliquip ex ea commodo consequa</li>
+            <li>Duis aute irure dolor in reprehenderit in voluptate velit</li>
+            <li>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</li>
+          </ul>
+          <p>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>
         </div>
+      </div>
     </section>
+  )
 }
