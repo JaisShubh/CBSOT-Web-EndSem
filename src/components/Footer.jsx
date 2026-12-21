@@ -1,8 +1,8 @@
-import React from 'react'
-import Crest from './Crest'
-import Newsletter from './Newsletter'
-import SocialIcons from './SocialIcons'
-import BackToTop from './BackToTop'
+import React from 'react';
+import Crest from './Crest';
+import Newsletter from './Newsletter';
+import SocialIcons from './SocialIcons';
+import BackToTop from './BackToTop';
 
 export default function Footer() {
   return (

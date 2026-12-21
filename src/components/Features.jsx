@@ -1,6 +1,6 @@
-import { imagePath } from '../images'
-import React from 'react'
-import { features } from '../data'
+import { imagePath } from '../images';
+import React from 'react';
+import { features } from '../data';
 
 export default function Features() {
   return (
