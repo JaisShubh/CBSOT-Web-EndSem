@@ -1,6 +1,6 @@
-import { imagePath } from '../images'
-import React, { useState } from 'react'
-import Title from './Title'
+import { imagePath } from '../images';
+import React, { useState } from 'react';
+import Title from './Title';
 
 const categories = ['All', 'App', 'Cards', 'Web']
 

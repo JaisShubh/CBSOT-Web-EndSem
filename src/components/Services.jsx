@@ -1,6 +1,7 @@
-import React from 'react'
-import Title from './Title'
-import { services } from '../data'
+import { imagePath } from '../images';
+import React from 'react';
+import Title from './Title';
+import { services } from '../data';
 
 export default function Services() {
   return (
@@ -27,11 +28,7 @@ export default function Services() {
           ))}
         </div>
 
-        <div
-          className="photo desk"
-          role="img"
-          aria-label="Overhead view of a designer's desk"
-        />
+        <img className="desk" src={imagePath('services.jpg')} alt="Workspace" />
       </div>
     </section>
   )
